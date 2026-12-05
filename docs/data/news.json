@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-04T14:38:48.954Z",
+  "lastUpdated": "2026-12-05T15:28:08.387Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS",
+      "description": "Red Bull's Isack Hadjar takes a maiden Formula 1 pole position for the season-closing Abu Dhabi Grand Prix.",
+      "pubDate": "Sat, 05 Dec 2026 15:26:43 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS",
+      "description": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
+      "pubDate": "Fri, 04 Dec 2026 15:19:52 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS",
+      "description": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
+      "pubDate": "Fri, 04 Dec 2026 14:49:30 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "Andrew Benson Q&A: Send us your questions",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o?at_medium=RSS",
@@ -10,31 +31,10 @@
       "source": "BBC Sport F1"
     },
     {
-      "title": "Norris heads Verstappen in Abu Dhabi practice",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS",
-      "description": "McLaren's Lando Norris is fastest from Red Bull's Max Verstappen in Friday practice at the Abu Dhabi Grand Prix.",
-      "pubDate": "Fri, 04 Dec 2026 14:10:22 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
       "title": "F1: Chequered Flag",
       "link": "https://www.bbc.co.uk/sounds/play/p0prcxf2?at_medium=RSS",
       "description": "Lewis Hamilton on his rivalry with Charles Leclerc and what comes next at Ferrari.",
       "pubDate": "Thu, 03 Dec 2026 22:51:00 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "I can do better when racing Leclerc, says Hamilton",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS",
-      "description": "Lewis Hamilton says he \"can do better\" in terms of avoiding on-track conflict with Ferrari team-mate Charles Leclerc.",
-      "pubDate": "Thu, 03 Dec 2026 15:48:27 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS",
-      "description": "All the key BBC coverage details for the Abu Dhabi Grand Prix, which takes place from 4 to 6 December.",
-      "pubDate": "Thu, 03 Dec 2026 10:50:01 GMT",
       "source": "BBC Sport F1"
     }
   ]
