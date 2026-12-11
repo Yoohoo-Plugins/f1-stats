@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-10T22:20:54.215Z",
+  "lastUpdated": "2026-12-11T23:13:14.409Z",
   "total": 5,
   "articles": [
+    {
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS",
+      "description": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
+      "pubDate": "Fri, 11 Dec 2026 15:31:48 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "Wheatley to become Aston Martin team principal",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS",
@@ -28,13 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS",
       "description": "With the 2026 season complete, BBC Sport breaks down what to expect in F1 next year, including more sprint races and Portugal and Istanbul's return.",
       "pubDate": "Wed, 09 Dec 2026 07:27:48 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS",
-      "description": "Lewis Hamilton says he will continue to speak up about wealth inequality and injustice after Elon Musk brands him a 'hypocrite'.",
-      "pubDate": "Tue, 08 Dec 2026 23:31:09 GMT",
       "source": "BBC Sport F1"
     }
   ]
