@@ -1,7 +1,14 @@
 {
-  "lastUpdated": "2026-12-16T16:59:31.653Z",
+  "lastUpdated": "2026-12-17T12:47:30.424Z",
   "total": 5,
   "articles": [
+    {
+      "title": "Ferrari want 'confident humility' from new team boss",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
+      "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
+      "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
+      "source": "BBC Sport F1"
+    },
     {
       "title": "Verstappen race engineer Lambiase to join McLaren in July",
       "link": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS",
@@ -28,13 +35,6 @@
       "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS",
       "description": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
       "pubDate": "Sat, 12 Dec 2026 11:27:56 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "FIA orders Russia to close offices in occupied Ukraine",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS",
-      "description": "Russia is ordered to close offices of its automobile federation that have been opened in occupied parts of Ukraine.",
-      "pubDate": "Fri, 11 Dec 2026 15:31:48 GMT",
       "source": "BBC Sport F1"
     }
   ]
