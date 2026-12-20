@@ -15,8 +15,8 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 87.335,
-      "best_lap_time": "1:27.335",
+      "best_lap": null,
+      "best_lap_time": null,
       "gap_to_fastest": null
     },
     {
@@ -25,9 +25,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.07,
-      "best_lap_time": "+0.735",
-      "gap_to_fastest": 0.7349999999999994
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 3,
@@ -35,9 +35,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.226,
-      "best_lap_time": "+0.891",
-      "gap_to_fastest": 0.8910000000000053
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 4,
@@ -45,9 +45,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 87.949,
-      "best_lap_time": "+0.614",
-      "gap_to_fastest": 0.6140000000000043
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 5,
@@ -55,9 +55,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 87.85,
-      "best_lap_time": "+0.515",
-      "gap_to_fastest": 0.5150000000000006
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 6,
@@ -65,9 +65,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 87.508,
-      "best_lap_time": "+0.173",
-      "gap_to_fastest": 0.17300000000000182
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 7,
@@ -75,9 +75,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 87.97,
-      "best_lap_time": "+0.635",
-      "gap_to_fastest": 0.6350000000000051
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 8,
@@ -85,9 +85,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.109,
-      "best_lap_time": "+0.774",
-      "gap_to_fastest": 0.7740000000000009
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 9,
@@ -95,9 +95,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 90.027,
-      "best_lap_time": "+2.692",
-      "gap_to_fastest": 2.6920000000000073
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 10,
@@ -105,9 +105,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.953,
-      "best_lap_time": "+1.618",
-      "gap_to_fastest": 1.6180000000000092
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 11,
@@ -115,9 +115,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.587,
-      "best_lap_time": "+1.252",
-      "gap_to_fastest": 1.2520000000000095
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 12,
@@ -125,9 +125,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.816,
-      "best_lap_time": "+1.481",
-      "gap_to_fastest": 1.4810000000000088
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 13,
@@ -135,9 +135,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 89.659,
-      "best_lap_time": "+2.324",
-      "gap_to_fastest": 2.3240000000000123
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 14,
@@ -145,9 +145,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 89.357,
-      "best_lap_time": "+2.022",
-      "gap_to_fastest": 2.0220000000000056
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 15,
@@ -155,9 +155,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.799,
-      "best_lap_time": "+1.464",
-      "gap_to_fastest": 1.4640000000000128
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 16,
@@ -165,9 +165,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 89.172,
-      "best_lap_time": "+1.837",
-      "gap_to_fastest": 1.8370000000000033
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 17,
@@ -175,9 +175,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 88.532,
-      "best_lap_time": "+1.197",
-      "gap_to_fastest": 1.1970000000000027
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 18,
@@ -185,9 +185,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 89.479,
-      "best_lap_time": "+2.144",
-      "gap_to_fastest": 2.1440000000000055
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 19,
@@ -195,9 +195,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 90.157,
-      "best_lap_time": "+2.822",
-      "gap_to_fastest": 2.8220000000000027
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 20,
@@ -205,9 +205,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 89.754,
-      "best_lap_time": "+2.419",
-      "gap_to_fastest": 2.419000000000011
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 21,
@@ -215,9 +215,9 @@
       "driver_code": null,
       "driver_name": null,
       "team": null,
-      "best_lap": 91.568,
-      "best_lap_time": "+4.233",
-      "gap_to_fastest": 4.233000000000004
+      "best_lap": null,
+      "best_lap_time": null,
+      "gap_to_fastest": null
     },
     {
       "position": 22,
