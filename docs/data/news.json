@@ -1,41 +1,41 @@
 {
-  "lastUpdated": "2026-12-22T13:49:34.391Z",
+  "lastUpdated": "2026-12-23T13:31:02.807Z",
   "total": 5,
   "articles": [
     {
-      "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
-      "link": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn?at_mid=jQKGOajVA1",
-      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "pubDate": "Mon, 21 Dec 2026 22:01:00 GMT",
+      "title": "Who will be Ferrari's next F1 boss? MotoGP mastermind, Horner and other leading candidates",
+      "link": "https://www.espn.com/f1/story/_/id/50810720/ferrari-contenders-fred-vasseur-christian-horner",
+      "description": "From MotoGP champion Massimo Rivola to former Red Bull chief Christian Horner, ESPN assesses the contenders to replace Fred Vasseur at Ferrari.",
+      "pubDate": "Wed, 23 Dec 2026 02:37:46 EST",
+      "source": "ESPN F1"
+    },
+    {
+      "title": "Were F1's 2026 rules a disaster? Or could they help shape the sport's future?",
+      "link": "https://www.espn.com/racing/f1/story/_/id/50849535/formula-1-2026-regulations",
+      "description": "F1's 2026 rules had countless critics, and they'll be phased out in little more than three years, but did they contain a silver lining for the sport?",
+      "pubDate": "Wed, 23 Dec 2026 02:12:02 EST",
+      "source": "ESPN F1"
+    },
+    {
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA",
+      "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+      "pubDate": "Wed, 23 Dec 2026 00:52:55 GMT",
       "source": "BBC Sport F1"
     },
     {
-      "title": "The Chequered Flag Podcast",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
-      "description": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
-      "pubDate": "Fri, 18 Dec 2026 17:00:00 GMT",
-      "source": "BBC Sport F1"
+      "title": "Colapinto grateful to Tevez for helping him 'fulfil dream' in farewell match",
+      "link": "https://www.espn.com/f1/story/_/id/50849380/franco-colapinto-carlos-tevez-exhibition-dream",
+      "description": "Franco Colapinto has thanked Carlos Tevez for allowing him to \"fulfill another dream\" after the Formula 1 driver participated in his farewell exhibition match.",
+      "pubDate": "Mon, 21 Dec 2026 13:22:36 EST",
+      "source": "ESPN F1"
     },
     {
-      "title": "Ferrari fire head of track engineering Togninalli",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS",
-      "description": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-      "pubDate": "Fri, 18 Dec 2026 10:23:24 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "link": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS",
-      "description": "Formula 2 champion Alex Dunne says his goal of racing in Formula 1 is \"not finished\" as he eyes up a possible dual-role along with his confirmed IndyCar schedule.",
-      "pubDate": "Thu, 17 Dec 2026 18:14:55 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS",
-      "description": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-      "pubDate": "Thu, 17 Dec 2026 11:55:07 GMT",
-      "source": "BBC Sport F1"
+      "title": "F1 world champion Antonelli congratulated at Vatican by Pope Leo XIV",
+      "link": "https://www.espn.com/f1/story/_/id/50849441/f1-kimi-antonelli-pope-vatican",
+      "description": "Pope Leo XIV, a car aficionado known for taking lengthy road trips when he was younger and his love of all things automotive, met with Formula 1 champion Kimi Antonelli on Monday to congratulate him o",
+      "pubDate": "Mon, 21 Dec 2026 12:44:26 EST",
+      "source": "ESPN F1"
     }
   ]
 }
