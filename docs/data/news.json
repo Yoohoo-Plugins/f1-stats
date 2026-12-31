@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:59:38.541Z",
+  "lastUpdated": "2026-12-31T14:15:07.315Z",
   "total": 5,
   "articles": [
     {
@@ -24,17 +24,17 @@
       "source": "BBC Sport F1"
     },
     {
-      "title": "Star-studded, iconic, Oscar-winning mafia epic",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m000qf0f/the-godfather?at_mid=DhnFk1hhg0",
-      "description": "Directed by Francis Ford Coppola and starring Al Pacino, Marlon Brando and Diane Keaton",
-      "pubDate": "Tue, 22 Dec 2026 00:50:20 GMT",
-      "source": "BBC Sport F1"
-    },
-    {
       "title": "The Chequered Flag Podcast",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS",
       "description": "The Chequered Flag team look back on a historic 2026 Formula 1 season.",
       "pubDate": "Fri, 18 Dec 2026 17:00:00 GMT",
+      "source": "BBC Sport F1"
+    },
+    {
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS",
+      "description": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "pubDate": "Fri, 18 Dec 2026 10:23:24 GMT",
       "source": "BBC Sport F1"
     }
   ]
